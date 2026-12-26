@@ -13,6 +13,10 @@ Research only. There is no watch face or code here yet, and nothing has been tes
 3. Design it and preview it on a computer.
 4. Only then think about putting it on a real band.
 
+## Guides
+
+- [How to get your band's key](docs/band-key.md)
+
 ## Good to know
 
 - This is a hobby project. It is not linked to Xiaomi or Zepp.
